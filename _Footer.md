@@ -9,3 +9,4 @@ A short Introduction: https://drive.google.com/file/d/1EnzFBSPU4RSUXol2IJVnSn6Yt
 
 Further Details: https://photos.app.goo.gl/GSD4jE9Kr8f3YFmX9
 
+For Releases check: https://drive.google.com/drive/folders/1ft8uT3_f71eUwqaUD-ewFBKkM1TZsv3j?usp=sharing
