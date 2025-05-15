@@ -5,7 +5,7 @@ The tablet interface facilitates seamless communication between the astronaut in
 
 Project came as part of the research question of the European Space Agency Audio Visual Space Walk Project and latter was funded by [Wissemhauf in Dialogue.](https://wissenschaft-im-dialog.de/).
 
-A short Introduction: https://drive.google.com/drive/folders/1V7kli_0VhcwO5yzavXMSuuA8LnT3y1L3?usp=sharing
+A short Introduction: https://drive.google.com/file/d/1EnzFBSPU4RSUXol2IJVnSn6YtShOrBA6/view?usp=sharing
 
 Further Details: https://photos.app.goo.gl/GSD4jE9Kr8f3YFmX9
 
