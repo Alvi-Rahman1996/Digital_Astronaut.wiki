@@ -9,6 +9,8 @@ A short Introduction: https://drive.google.com/file/d/1EnzFBSPU4RSUXol2IJVnSn6Yt
 
 Further Details: https://photos.app.goo.gl/GSD4jE9Kr8f3YFmX9
 
+Workshop GI-VR/AR-2025:https://github.com/Alvi-Rahman1996/Digital_Astronaut/wiki/5.5.-GI%E2%80%90VR-AR%E2%80%90Workshop%E2%80%902025
+
 For Releases check: https://drive.google.com/drive/folders/1ft8uT3_f71eUwqaUD-ewFBKkM1TZsv3j?usp=sharing
 
 Repair Manual:https://drive.google.com/file/d/18Q86-L9T23QgdzoUKscLmx6340JtHpiF/view?usp=sharing
